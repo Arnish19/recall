@@ -1,0 +1,29 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+/.infra/
+/.hypothesis/
+/build/
+/develop-eggs/
+/dist/
+/eggs/
+/.python-version
+/.pytest_cache/
+
+# Next.js
+/.next/
+/out/
+node_modules/
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
